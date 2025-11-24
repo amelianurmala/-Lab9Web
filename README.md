@@ -117,5 +117,6 @@
 
 <img width="1366" height="675" alt="Screenshot (1257)" src="https://github.com/user-attachments/assets/efc3f2b8-b37c-40fb-a7b9-7dcb6d00acae" />
 
-<img width="1366" height="768" alt="Screenshot (1259)" src="https://github.com/user-attachments/assets/fd952c9e-1837-4284-b5ef-e0c8e22b987c" />
+<img width="1366" height="677" alt="Screenshot (1259)" src="https://github.com/user-attachments/assets/8250e5ca-af94-423c-935a-46df7263bf96" />
+
 
